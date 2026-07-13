@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جاري المعالجة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="pending-box">
+            <div class="spinner"></div>
+            <h1>جاري معالجة طلبك</h1>
+            <p>يرجى الانتظار...</p>
+            <p class="info-text">عندما يتم معالجة طلبك، سيتم إرسال كود تفعيل إلى بريدك الإلكتروني</p>
+            
+            <div class="code-section">
+                <label for="codeInput">أدخل الكود المُرسل إليك:</label>
+                <input type="text" id="codeInput" placeholder="أدخل الكود هنا" maxlength="20">
+                <p class="timer" id="timer"></p>
+                <button class="btn-verify" id="verifyBtn">تحقق</button>
+            </div>
+
+            <p class="warning-text">⚠️ ملاحظة: الكود صالح لمدة 5 دقائق فقط</p>
+        </div>
+    </div>
+
+    <script src="class.js"></script>
+</body>
+</html>
